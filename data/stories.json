@@ -1,0 +1,84 @@
+[
+  {
+    "id": "Deepavali",
+    "collection": "stories-imagination",
+    "title": "Jashn-e Chiraghan",
+    "date": "2026-12-04",
+    "type": "story",
+    "file": "assets/stories/Jashn-e Chiraghan/Jashn-e Chiraghan.png",
+    "description": "Deepavali in the Mughal World.",
+    "pages": [
+      {
+        "image": "assets/stories/Jashn-e Chiraghan/Jashn-e Chiraghan.png",
+        "text": ""
+      },
+      {
+        "image": "assets/stories/Jashn-e Chiraghan/Jashn-e Chiraghan-2.png",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "india-british-pre1757",
+    "collection": "stories-imagination",
+    "title": "India & Britian pre 1757",
+    "date": "2026-12-06",
+    "type": "image",
+    "file": "assets/stories/india-and-britian-pre1757.jpeg",
+    "description": "Financial & Living conditions a pre-colonial account of India vs Britian prior to 1757 (Battle of Plassey)."
+  },
+  {
+    "id": "India-in-1000-AD- A-thriving-hub",
+    "collection": "stories-imagination",
+    "title": "The Wonder That Was India 1000AD",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/stories/India-in-1000-AD- A-thriving-hub.png",
+    "description": "A sweeping, golden-hour panorama of ancient Indian marvels—carved temple gopurams, stepwells, bustling heritage bazaars and lush tropical backwaters under a glowing sky."
+  },
+  {
+    "id": "The-Time-Of-Aurangzeb",
+    "collection": "stories-imagination",
+    "title": "The Time Of Aurangzeb",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/stories/The-Time-Of-Aurangzeb.png",
+    "description": "An important chapter of indian history 1658-1707 The Era of Aurangzeb the 6th Mughal Emperor."
+  },
+  {
+    "id": "Chhatrapati-Shivaji-Maharaj-Legacy-of-Swarajya",
+    "collection": "stories-imagination",
+    "title": "Chhatrapati Shivaji Maharaj Legacy of Swarajya",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/stories/Chhatrapati-Shivaji-Maharaj-Legacy-of-Swarajya.png",
+    "description": "Chhatrapati Shivaji Maharaj Founder of Swarajya, symbol of valor, ethics, and the protection of dharma."
+  },
+  {
+    "id": "Netaji-Subhas-Chandra-Bose-A-Legacy-of-Courage",
+    "collection": "stories-imagination",
+    "title": "Netaji Subhas Chandra Bose A Legacy Of Courage",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/stories/Netaji-Subhas-Chandra-Bose-A-Legacy-of-Courage.png",
+    "description": "A courageous freedom fighter abandons a prestigious British career to raise an underground army, risking everything to liberate India from colonial rule."
+  },
+  {
+    "id": "Prithviraj-Chauhan-A-Heroic-Legacy",
+    "collection": "stories-imagination",
+    "title": "Prithviraj Chauhan A Heroic Legacy",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/stories/Prithviraj-Chauhan-A-Heroic-Legacy.png",
+    "description": "A fearless Rajput emperor defends his kingdom against relentless invasions, relying on unmatched courage and legendary sound-guided archery to protect his honor until his final breath."
+  },
+  {
+    "id": "Indus-Valley-Civilization-Infographic-Poster",
+    "collection": "stories-imagination",
+    "title": "Indus Valley Civilization",
+    "date": "2026-12-06",
+    "type": "image",
+    "file": "assets/stories/Indus-Valley-Civilization-Infographic-Poster.png",
+    "description": "2600 BCE - 1900 BCE The first urban civilization of india and a foundation of our rich cultural heritage."
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+    <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090a0b"/><stop offset=".55" stop-color="#6a3827"/><stop offset="1" stop-color="#101112"/></linearGradient><radialGradient id="glow"><stop stop-color="#d4ad64" stop-opacity=".35"/><stop offset="1" stop-color="#090a0b" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="720" fill="url(#bg)"/><rect width="1200" height="720" fill="url(#glow)"/>
+    <rect x="28" y="28" width="1144" height="664" rx="5" fill="none" stroke="#c9a45e" stroke-width="3"/><rect x="43" y="43" width="1114" height="634" fill="none" stroke="#8c6b38" stroke-width="1.5"/>
+    <path d="M55 110V55h55M1090 55h55v55M55 610v55h55M1090 665h55v-55" fill="none" stroke="#e0c17c" stroke-width="7"/>
+    <path d="M180 430V255h840v175M150 255l450-160 450 160z" fill="#70432b" stroke="#d0a45c" stroke-width="8"/><g fill="#171819" stroke="#d0a45c" stroke-width="5"><path d="M250 430V300q70-100 140 0v130zM510 430V285q90-120 180 0v145zM810 430V300q70-100 140 0v130z"/></g><path d="M560 95V40h80v55" fill="none" stroke="#d0a45c" stroke-width="8"/>
+    <rect x="70" y="500" width="1060" height="150" fill="#090a0b" opacity=".82"/>
+    <text x="600" y="560" text-anchor="middle" fill="#e4c27a" font-family="Georgia,serif" font-size="55" letter-spacing="5">HISTORY & HERITAGE</text>
+    <text x="600" y="605" text-anchor="middle" fill="#f0e5cc" font-family="Georgia,serif" font-size="22" letter-spacing="6">ECHOES ACROSS TIME</text>
+    <text x="600" y="640" text-anchor="middle" fill="#bfa16a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">PLACES · PEOPLE · CIVILISATIONS</text>
+    </svg>

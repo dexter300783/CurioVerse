@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+    <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090a0b"/><stop offset=".55" stop-color="#28505a"/><stop offset="1" stop-color="#101112"/></linearGradient><radialGradient id="glow"><stop stop-color="#d4ad64" stop-opacity=".35"/><stop offset="1" stop-color="#090a0b" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="720" fill="url(#bg)"/><rect width="1200" height="720" fill="url(#glow)"/>
+    <rect x="28" y="28" width="1144" height="664" rx="5" fill="none" stroke="#c9a45e" stroke-width="3"/><rect x="43" y="43" width="1114" height="634" fill="none" stroke="#8c6b38" stroke-width="1.5"/>
+    <path d="M55 110V55h55M1090 55h55v55M55 610v55h55M1090 665h55v-55" fill="none" stroke="#e0c17c" stroke-width="7"/>
+    <g stroke="#c9a45e" stroke-width="5" fill="none"><rect x="420" y="145" width="360" height="310" rx="24"/><path d="M600 145V80M600 455v65M420 300H330M780 300h90M480 145V95M720 455v70M420 220H350M780 380h80"/><circle cx="600" cy="300" r="90"/><path d="M560 300h80M600 260v80"/></g><g fill="#c9a45e"><circle cx="600" cy="80" r="9"/><circle cx="330" cy="300" r="9"/><circle cx="870" cy="300" r="9"/></g>
+    <rect x="70" y="500" width="1060" height="150" fill="#090a0b" opacity=".82"/>
+    <text x="600" y="560" text-anchor="middle" fill="#e4c27a" font-family="Georgia,serif" font-size="55" letter-spacing="5">AI APPS & UTILITIES</text>
+    <text x="600" y="605" text-anchor="middle" fill="#f0e5cc" font-family="Georgia,serif" font-size="22" letter-spacing="6">IDEAS MADE USEFUL</text>
+    <text x="600" y="640" text-anchor="middle" fill="#bfa16a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">TOOLS · EXPERIMENTS · INNOVATION</text>
+    </svg>

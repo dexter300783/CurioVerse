@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+    <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090a0b"/><stop offset=".55" stop-color="#8b6b32"/><stop offset="1" stop-color="#101112"/></linearGradient><radialGradient id="glow"><stop stop-color="#d4ad64" stop-opacity=".35"/><stop offset="1" stop-color="#090a0b" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1200" height="720" fill="url(#bg)"/><rect width="1200" height="720" fill="url(#glow)"/>
+    <rect x="28" y="28" width="1144" height="664" rx="5" fill="none" stroke="#c9a45e" stroke-width="3"/><rect x="43" y="43" width="1114" height="634" fill="none" stroke="#8c6b38" stroke-width="1.5"/>
+    <path d="M55 110V55h55M1090 55h55v55M55 610v55h55M1090 665h55v-55" fill="none" stroke="#e0c17c" stroke-width="7"/>
+    <circle cx="600" cy="310" r="205" fill="#9c7736" stroke="#e1c27a" stroke-width="18"/><circle cx="600" cy="310" r="175" fill="none" stroke="#4a351b" stroke-width="5" stroke-dasharray="7 10"/><circle cx="600" cy="310" r="140" fill="none" stroke="#d9b66b" stroke-width="4"/><path d="M540 390V230h95v160M520 250h135M565 205q35-55 70 0" stroke="#4a351b" stroke-width="12" fill="none"/><g fill="#e8d39b"><circle cx="600" cy="125" r="7"/><circle cx="600" cy="495" r="7"/></g>
+    <rect x="70" y="500" width="1060" height="150" fill="#090a0b" opacity=".82"/>
+    <text x="600" y="560" text-anchor="middle" fill="#e4c27a" font-family="Georgia,serif" font-size="55" letter-spacing="5">COINFOGRAPHICS</text>
+    <text x="600" y="605" text-anchor="middle" fill="#f0e5cc" font-family="Georgia,serif" font-size="22" letter-spacing="6">STORIES STRUCK IN METAL</text>
+    <text x="600" y="640" text-anchor="middle" fill="#bfa16a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">COINS · TOKENS · MEDALS · CURRENCY</text>
+    </svg>

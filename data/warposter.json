@@ -1,0 +1,110 @@
+[
+  {
+    "id": "second-battle-of-tarain",
+    "collection": "warposter",
+    "title": "Second Battle of Tarain",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/posters/second-battle-of-tarain.png",
+    "description": "The decisive conflict between Muhammad Ghori and Prithviraj Chauhan."
+  },
+  {
+    "id": "first-battle-of-panipat",
+    "collection": "warposter",
+    "title": "First Battle of Panipat",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/posters/first-battle-of-panipat.png",
+    "description": "Babur's victory over Ibrahim Lodi and the beginning of Mughal rule in India."
+  },
+  {
+    "id": "battle-of-haldighati",
+    "collection": "warposter",
+    "title": "Battle of Haldighati",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/posters/battle-of-haldighati.png",
+    "description": "The celebrated confrontation involving Maharana Pratap and the Mughal forces."
+  },
+  {
+    "id": "battle-of-hydaspes",
+    "collection": "warposter",
+    "title": "Battle of the Hydaspes",
+    "date": "2026-12-04",
+    "type": "image",
+    "file": "assets/posters/battle-of-hydaspes.png",
+    "description": "Alexander the Great's campaign against King Porus near the Hydaspes River."
+  },
+  {
+    "id": "second-battle-of-panipat",
+    "collection": "warposter",
+    "title": "Second Battle of Panipat",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/second-battle-of-panipat.png",
+    "description": "A decisive clash that reshaped the course of Indian history. Fought between the Mughal forces of Akbar, led by Bairam Khan, and the army of Hemu, this battle secured Mughal power in North India and marked a turning point in the establishment of the Mughal Empire."
+  },
+  {
+    "id": "third-battle-of-panipat",
+    "collection": "warposter",
+    "title": "Third Battle of Panipat",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/third-battle-of-panipat.png",
+    "description": "The major eighteenth-century contest between the Maratha Confederacy and Ahmad Shah Durrani."
+  },
+  {
+    "id": "battle-of-plassey",
+    "collection": "warposter",
+    "title": "Battle of Plassey",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/battle-of-plassey.png",
+    "description": "A turning point in the rise of East India Company power in Bengal."
+  },
+  {
+    "id": "battle-of-khanwa",
+    "collection": "warposter",
+    "title": "Battle of Khanwa",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/battle-of-khanwa.png",
+    "description": "Babur's confrontation with the Rajput confederacy led by Rana Sanga."
+  },
+  {
+    "id": "battle-of-samugarh",
+    "collection": "warposter",
+    "title": "Battle of Samugarh",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/battle-of-samugarh.png",
+    "description": "A decisive Mughal succession battle in which Aurangzeb defeated Dara Shikoh, paving the way for his rise to the Mughal throne."
+  },
+  {
+    "id": "battle-of-pollilur",
+    "collection": "warposter",
+    "title": "Battle of Pollilur",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/battle-of-pollilur.png",
+    "description": "A major Mysorean victory under Hyder Ali and Tipu Sultan over the East India Company, highlighting the growing military challenge to British expansion in South India."
+  },
+  {
+    "id": "siege-of-seringapatam",
+    "collection": "warposter",
+    "title": "Siege of Seringapatam",
+    "date": "2026-12-05",
+    "type": "image",
+    "file": "assets/posters/siege-of-seringapatam.png",
+    "description": "The final assault on Tipu Sultan's capital brought the Fourth Anglo-Mysore War to an end and marked a major expansion of British power in South India."
+  },
+  {
+    "id": "battle-of-buxar",
+    "collection": "warposter",
+    "title": "Battle of Buxar",
+    "date": "2026-12-06",
+    "type": "image",
+    "file": "assets/posters/battle-of-buxar.png",
+    "description": "A decisive East India Company victory over the combined forces of the Mughal emperor, the Nawab of Awadh and the Nawab of Bengal, strengthening Company control over eastern India."
+  }
+]

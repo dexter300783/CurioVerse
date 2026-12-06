@@ -1,0 +1,52 @@
+{
+  "site": {
+    "name": "CurioVerse",
+    "tagline": "A Universe of Curiosities",
+    "description": "Art · History · Imagination · Innovation"
+  },
+  "collections": [
+    {
+      "id": "warposter",
+      "title": "WarPoster",
+      "subtitle": "Theatre of History",
+      "description": "Cinematic visual chronicles of decisive battles, commanders and turning points that shaped the subcontinent and the world.",
+      "cover": "assets/covers/warposter.jpg",
+      "featured": true
+    },
+    {
+      "id": "coinfographics",
+      "title": "Coinfographics",
+      "subtitle": "Stories struck in metal",
+      "description": "Explore coins, tokens, medals and currency through richly researched visual histories.",
+      "cover": "assets/covers/coinfographics.jpg"
+    },
+    {
+      "id": "history-heritage",
+      "title": "History & Heritage",
+      "subtitle": "Echoes across time",
+      "description": "Discover places, people, architecture and cultural legacies through visual storytelling.",
+      "cover": "assets/covers/heritage.jpg"
+    },
+    {
+      "id": "ai-creative-studio",
+      "title": "AI Creative Studio",
+      "subtitle": "Imagination, reimagined",
+      "description": "A changing exhibition of original AI-assisted art, concepts and experiments.",
+      "cover": "assets/covers/creative.jpg"
+    },
+    {
+      "id": "ai-apps-utilities",
+      "title": "AI Apps & Utilities",
+      "subtitle": "Ideas made useful",
+      "description": "Explore practical experiments, interactive tools and digital utilities.",
+      "cover": "assets/covers/apps.jpg"
+    },
+    {
+      "id": "stories-imagination",
+      "title": "Stories & Imagination",
+      "subtitle": "Worlds between the lines",
+      "description": "Illustrated stories, characters, memories and imaginative journeys for curious minds.",
+      "cover": "assets/covers/stories.jpg"
+    }
+  ]
+}

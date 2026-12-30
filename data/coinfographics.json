@@ -70,5 +70,50 @@
     "type": "image",
     "file": "assets/coininfographics/Sher-Shah-Suri-One-Rupee.jpeg",
     "description": "Rupiya (derived from rupa, meaning wrought silver), it replaced the older tanka and became the direct ancestor of the modern Indian rupee."
+  },
+  {
+    "id": "Tilakji",
+    "collection": "coinfographics",
+    "title": "Tilakji 5 Rupee",
+    "date": "2026-12-30",
+    "type": "image",
+    "file": "assets/coininfographics/Tilakji.png",
+    "description": "The 2007 ₹5 'Tilakji' commemorative coin is a scarce, withdrawn Indian coin minted for the 150th birth anniversary."
+  },
+  {
+    "id": "CropScience",
+    "collection": "coinfographics",
+    "title": "CropScience 5 Rupee",
+    "date": "2026-12-30",
+    "type": "image",
+    "file": "assets/coininfographics/CropScience.png",
+    "description": "The 1996 5-rupee Crop Science Congress coin is a scarce Republic India commemorative coin minted in Kolkata to mark the 2nd International Crop Science Congress."
+  },
+  {
+    "id": "Netaji1996",
+    "collection": "coinfographics",
+    "title": "Netaji 1996 2 Rupee",
+    "date": "2026-12-30",
+    "type": "image",
+    "file": "assets/coininfographics/Netaji1996.png",
+    "description": "The 1996 ₹2 Subhas Chandra Bose coin is a rare error-date commemorative issue from the Calcutta (Kolkata) Mint—meant to mark his 1997 birth centenary."
+  },
+  {
+    "id": "One-Rupee_1962",
+    "collection": "coinfographics",
+    "title": "One Rupee 1962",
+    "date": "2026-12-30",
+    "type": "image",
+    "file": "assets/coininfographics/One-Rupee_1962.png",
+    "description": "One Rupee 1962 compared with later Republic definitive issues, had a relatively small output, making uncirculated pieces harder to source than worn pocket-change coins."
+  },
+  {
+    "id": "PCM",
+    "collection": "coinfographics",
+    "title": "PCM",
+    "date": "2026-12-30",
+    "type": "image",
+    "file": "assets/coininfographics/PCM.png",
+    "description": "The 2018 ₹5 Prasanta Chandra Mahalanobis (PCM) 'large portrait' coin is the scarcer reverse variety of India's 125th birth anniversary commemorative issue."
   }
 ]

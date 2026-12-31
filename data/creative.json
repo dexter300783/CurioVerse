@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "id": "Calendar 2027",
+    "collection": "ai-creative-studio",
+    "title": "Calendar 2027",
+    "date": "2026-12-31",
+    "type": "story",
+    "file": "assets/creative/Taj Mahal Jan 2027.png",
+    "description": "Calendar 2027",
+    "pages": [
+      {
+        "image": "assets/creative/Taj Mahal Jan 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Ajanta & Ellora Feb 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Amber Fort March 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Red Fort April 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Qutub Minar May 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Hampi June 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Konark Sun Temple July 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Fatehpur Sikri Aug 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Chola Temple September 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Meenakshi Temple Oct 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Khajuraho Nov 2027.png",
+        "text": ""
+      },
+      {
+        "image": "assets/creative/Mysore Palace Dec 2027.png",
+        "text": ""
+      }
+    ]
+  }
+]
